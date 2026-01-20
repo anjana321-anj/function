@@ -17,6 +17,54 @@ instock = list(filter(lambda x: x['instock'], products))
 print(instock)
 
 
+#QN.NO3
+def calculate_sum(start,end):
+    total=0
+    for i in range(start,end+1):
+        total+=i
+    return total
+print(calculate_sum(1,5))
+
+
+#QN.NO4
+def add(a,b):
+    return a+b
+def sub(a,b):
+    return a-b
+def mul(a,b):
+    return a*b
+def div(a,b):
+    if b==0:
+        return "Erroe! Division by zero is not allowed"
+    return a/b
+def calculator():
+    print("\n---Simple Calculator---")
+    print("1. Add")
+    print("2. Subtract")
+    print("3. Multiply")
+    print("4. Divide")
+    print("5. Exit")
+    While True:
+          choice=int(input("Enter your choice (1-5) : "))
+          if choice==5:
+              print("You choce to exit from the calculator. Bye!")
+              break
+          a=float(input("Enter the first number : "))
+          b=float(input("Enter the second number : "))
+          if choice==1:
+              print("Result:",add(a,b))
+          elif choice==2:
+              print("Result:",sub(a,b))
+          elif choice==3:
+              print("Result:",mul(a,b))
+          elif choice==4:
+              print("Result:",div(a,b))
+          else:
+              print("Invalid Choice")
+Calculator()
+
+
+
 # QN.NO5
 
 course = [{'title': 'Ancient Civilizations', 'genre': 'history'}, {'title': 'Corporate'
