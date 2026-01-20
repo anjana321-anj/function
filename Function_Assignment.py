@@ -44,7 +44,7 @@ def calculator():
     print("3. Multiply")
     print("4. Divide")
     print("5. Exit")
-    While True:
+    while True:
           choice=int(input("Enter your choice (1-5) : "))
           if choice==5:
               print("You choce to exit from the calculator. Bye!")
