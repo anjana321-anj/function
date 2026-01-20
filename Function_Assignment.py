@@ -17,7 +17,7 @@ instock = list(filter(lambda x: x['instock'], products))
 print(instock)
 
 
-# QN.NO3
+# QN.NO5
 
 course = [{'title': 'Ancient Civilizations', 'genre': 'history'}, {'title': 'Corporate'
                                                                    'Finance', 'genre': 'commerce'}, {'title': 'Modern World History', 'genre': 'history'}]
@@ -25,7 +25,7 @@ value = list(filter(lambda x: x['genre'] == 'history', course))
 print(value)
 
 
-# QN.NO4
+# QN.NO6
 
 emails = [
     'ram.sharma@gmail.com',
@@ -38,14 +38,14 @@ value = list(filter(lambda x: x.endswith('@hooya.com')
 print(value)
 
 
-# QN.NO5
+# QN.NO7
 
 price = [100, 50, 200, 75]
 value = list(map(lambda x: x*0.8, price))
 print(value)
 
 
-# QN.NO6
+# QN.NO8
 
 def skip_two(lst):
     return lst[1:12:3]
@@ -54,7 +54,7 @@ result = skip_two(data)
 print(result)
 
 
-# QN.NO7
+# QN.NO9
 
 def remove_at_idx(lst, idx):
     return lst[:idx] + lst[idx+1:]
@@ -66,7 +66,7 @@ print("Original list:", lst)
 print("New list after removal:", new_list)
 
 
-# QN.NO8
+# QN.NO10
 
 def clean_message(text):
     cleaned = ""
@@ -81,7 +81,7 @@ result = clean_message(user_input)
 print("Cleaned message:", result)
 
 
-# QN.NO9
+# QN.NO11
 
 users_db = {}
 def register_user(username, password, email):
@@ -130,7 +130,7 @@ if __name__ == "__main__":
     main()
 
 
-# QN.NO10
+# QN.NO12
 
 inventory = [
     {'name': 'Laptop', 'price': 50000, 'quantity': 5}
@@ -241,7 +241,7 @@ while True:
         print("Invalid choice! Please enter a number between 1 and 6.")
 
 
-# QN.NO11
+# QN.NO13
 
 contacts = [
     {'name': 'Ram kc', 'phone': '9801234567', 'email': 'ram@email.com'}
